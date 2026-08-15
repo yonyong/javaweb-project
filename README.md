@@ -1,5 +1,7 @@
+
+
 # javaweb-project
-一个功能简单的web项目，项目基于servlet+jsp，数据库为MySQL，，没有使用框架。前端用bootstrap功能较为简单登录注册，进入主界面对信息增删改查
+一个功能简单的web项目，项目基于servlet+jsp，数据库为MySQL，没有使用框架。前端用bootstrap功能较为简单登录注册，进入主界面对信息增删改查
 
 项目所费精力主要在于几个校验模块
 
@@ -23,7 +25,6 @@ https://github.com/yonyong/Springboot_test.git
 
 
 事实证明，某种意义上，提升的最有效方式还是做项目。
-
 
 
 
@@ -91,4 +92,3 @@ https://github.com/yonyong/Springboot_test.git
 2）	可以酌情增加密码找回功能；     （这个模块没有再做，原理基本一样）
 
 3）	登录成功后跳转到消息列表页面；
-
